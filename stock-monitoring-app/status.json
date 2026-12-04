@@ -8,9 +8,9 @@
     "last_state": "BETWEEN_THRESHOLD_AND_SMA",
     "below_streak": 0,
     "dip_alert_active": false,
-    "last_price": 674.0700073242188,
-    "last_sma_200": 684.9825503540039,
-    "last_threshold": 650.7334228363037,
-    "updated_at_utc": "2026-12-03T16:08:05.752548Z"
+    "last_price": 672.1599731445312,
+    "last_sma_200": 684.9730001831055,
+    "last_threshold": 650.7243501739501,
+    "updated_at_utc": "2026-12-04T08:55:53.357336Z"
   }
 }
