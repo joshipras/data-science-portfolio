@@ -5,12 +5,12 @@
   "dip_threshold": 46.09646222,
   "updated_at_utc": "2026-02-22T00:31:34.809619Z",
   "monitor_state": {
-    "last_state": "BELOW_THRESHOLD",
-    "below_streak": 1,
+    "last_state": "BETWEEN_THRESHOLD_AND_SMA",
+    "below_streak": 0,
     "dip_alert_active": false,
-    "last_price": 644.1599731445312,
-    "last_sma_200": 685.4044500732422,
-    "last_threshold": 651.13422756958,
-    "updated_at_utc": "2026-12-08T03:14:58.196750Z"
+    "last_price": 653.6900024414062,
+    "last_sma_200": 685.8751501464844,
+    "last_threshold": 651.5813926391602,
+    "updated_at_utc": "2026-12-10T04:45:21.762803Z"
   }
 }
